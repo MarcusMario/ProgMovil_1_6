@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Laboratorio_6</string>
+
+    <string name="libreria">Librería</string>
+    <string name="data_analysis">Data Analysis</string>
+    <string name="python_for_data_analysis">Python for Data Analysis</string>
+    <string name="idioma_ingl_s">Idioma: Inglés</string>
+    <string name="texto_libro">Este libro es una guía completa para el análisis de datos usando Python, cubriendo librerías como Pandas, NumPy y más.</string>
+
+    <string name="categoria">Categoría</string>
+    <string name="relacionados">Relacionados</string>
+    <string name="editorial">Editorial</string>
+
+    <string name="ebook">eBook</string>
+    <string name="f_sico_250_00">Físico $250.00</string>
+
+    <string name="genero_educacion">Género Educación</string>
+    <string name="edicion">Edición</string>
+    <string name="ediciondos">Edición 2</string>
+    <string name="ediciontres">Edición 3</string>
+</resources>
