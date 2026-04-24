@@ -1,4 +1,4 @@
-# Ejer 6 - Aplicación Android (Detalle de Libro)
+# Ejercicio 6 - Aplicación Android (Detalle de Libro)
 
 ## Descripción
 
